@@ -1,6 +1,19 @@
-# 4-Bit Synchronous Up-Counter with 7-Segment Display
+# 4-Bit-Synchronous-Up-Counter-with-7-Segment-Display
 
-This repository contains a Verilog HDL implementation of a 4-Bit Synchronous Up-Counter integrated with a 7-Segment Display Decoder. The design has been successfully synthesized using Xilinx Vivado.
+# Introduction :
+* Digital counters and displays are fundamental building blocks in digital electronics and system design. This project focuses on designing a 4-Bit Synchronous Up-Counter using Verilog HDL, which simulates a sequential counting system mapped to a 7-segment display decoder.
+The system consists of a synchronous counter where all flip-flops are triggered simultaneously by a common clock pulse, ensuring no timing delays or glitches. The 4-bit binary output is then processed by a combinational decoder module that translates the binary states into human-readable hexadecimal characters from 0 to F on a standard 7-segment display.
+
+# Features:
+✅ Synchronous Clock Design – All flip-flops share a common clock signal to ensure precise, synchronized state transitions and high-speed operation.
+
+✅ Modular Architecture – Designed with separate modules for the 4-bit counter logic and the 7-segment display decoder for clean and reusable code.
+
+✅ Real-Time Hexadecimal Decoding – Converts 4-bit binary values (0000 to 1111) directly into easily readable characters (0 to F) on a hardware display.
+
+✅ Optimized Synthesis – The entire Verilog code successfully passes Xilinx Vivado synthesis with minimal resource utilization and correct logic mapping.
+
+✅ Industry Standard Implementation – Utilizes standard Xilinx Design Constraints (XDC) to map logical ports directly to physical FPGA hardware pins.
 
 # Project Details
 - Language: Verilog HDL
